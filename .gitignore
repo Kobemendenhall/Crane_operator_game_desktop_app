@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+player_profiles.json
+player_profiles.tmp
+.DS_Store
